@@ -1,0 +1,6 @@
+{
+  "name": "EdgeSpend — Offline Android UPI & Local MCP Server",
+  "description": "100% offline Android mobile application in Kotlin & Jetpack Compose that captures UPI/bank notifications via NotificationListenerService, stores transactions in Room SQLite, and syncs with Google AI Edge Gallery via an embedded Ktor CIO MCP server on 127.0.0.1:8765.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
